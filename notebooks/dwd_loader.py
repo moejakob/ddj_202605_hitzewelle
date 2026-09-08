@@ -29,15 +29,15 @@ def get_daily_data(downloadpfad, stations=[], historisch=False):
 
     if len(stations) == 0:
         stations = [
-            "02712",
-            "03927",
-            "04175",
-            "04703",
-            "05229",
-            "05731",
-            "06263",
-            "06258",
-            "01584",
+            "02712", # Konstanz
+            "03927", # Pfullendorf
+            "04175", # Rheinfelden
+            "04703", # Sigmaringen-Laiz
+            "05229", # Villingen-Schwenningen
+            "05731", # Wutöschingen-Ofterdingen
+            "06263", # Singen
+            "06258", # Friedrichshafen-Unterraderach
+            "01584", # Geisingen
         ]
 
     # Downloadordner erstellen, falls noch nicht geschehen

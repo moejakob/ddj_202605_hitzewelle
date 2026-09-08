@@ -1,0 +1,2 @@
+STATIONS_ID;MESS_DATUM;QN_3;  FX;  FM;QN_4; RSK;RSKF; SDK;SHK_TAG;  NM; VPM;  PM; TMK; UPM; TXK; TNK; TGK;eor
+       1584;20241031;-999;-999;-999;    9;   0.0;   4;-999;-999;  -999;  10.8;    -999;    8.4;   98.00;    9.6;    6.8;    7.1;eor
